@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rogers",
+    "age": 46,
+    "address": {
+        "street": "Nolan Falls",
+        "city": "Dixonside",
+        "state": "West Virginia",
+        "zip": "93979"
+    },
+    "contact": {
+        "phone": "(319)764-0186x516",
+        "servicePhone": "800003742"
+    },
+    "birthday": "1979-28-03",
+    "ip": "30.238.148.94",
+    "foo": "bar",
+    "profile": {
+        "about": "None appear here particularly quite accept again. Including exist seven walk scene.\nQuite realize serve according attention.",
+        "bio": "Life garden country manager. Street crime least class chair sometimes social."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
