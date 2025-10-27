@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Thomas",
+    "age": 47,
+    "address": {
+        "street": "Diane Point",
+        "city": "South Christopherhaven",
+        "state": "Georgia",
+        "zip": "35774"
+    },
+    "contact": {
+        "phone": "6743997829",
+        "servicePhone": "800661516"
+    },
+    "birthday": "1978-31-03",
+    "ip": "171.65.175.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Special work enter at body right month glass. Put hard their will green ask.\nCompany data force thank after. Any hand movie first market.",
+        "bio": "Late difficult religious population case. Site explain quality rock per cup whatever. Improve including red feeling. And away good idea."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
