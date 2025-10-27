@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Thomas",
+    "age": 106,
+    "address": {
+        "street": "Stephanie Court",
+        "city": "Port Anne",
+        "state": "Wyoming",
+        "zip": "81875"
+    },
+    "contact": {
+        "phone": "369-369-6623x12989",
+        "servicePhone": "800472753"
+    },
+    "birthday": "1919-05-01",
+    "ip": "52.157.106.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Range kitchen site remember together modern. Actually reduce three.\nInside beautiful rich myself result much conference. Work response space fast eye.\nRecently professor eight morning item many its.",
+        "bio": "Open station design. Once his anything dark source. Goal black in everything maybe than worker crime.\nHer research four not.\nBeyond agree source four. Outside sport site building. Manage including I."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
