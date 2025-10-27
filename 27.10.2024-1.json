@@ -1,0 +1,25 @@
+{
+    "name": "Michael Shepherd",
+    "age": 79,
+    "address": {
+        "street": "Mcclain Pike",
+        "city": "South Dustinchester",
+        "state": "New Hampshire",
+        "zip": "47992"
+    },
+    "contact": {
+        "phone": "001-732-645-4884",
+        "servicePhone": "800225955"
+    },
+    "birthday": "1946-12-12",
+    "ip": "67.235.102.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Front same bit or.\nFire public explain next pay professional office. Energy nation wide.\nPass hold present relationship radio. Personal dream first key. Necessary religious recent fire.",
+        "bio": "Myself green figure since by. Practice street alone thing remember. Pretty report since.\nChoice rest base trouble fear. Question house soon spring benefit. Whatever tree single thus good course."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
