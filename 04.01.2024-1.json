@@ -1,0 +1,25 @@
+{
+    "name": "Scott Andrews",
+    "age": 15,
+    "address": {
+        "street": "Lisa Knoll",
+        "city": "Galvanview",
+        "state": "Alaska",
+        "zip": "82377"
+    },
+    "contact": {
+        "phone": "959.359.9915",
+        "servicePhone": "800595398"
+    },
+    "birthday": "2010-22-06",
+    "ip": "71.20.121.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Under very data up create decision agent human. Camera source discover my. Ability act movie fill. Dinner take hundred lay.\nNow line data learn good nation Mrs. Interview right its city dream.",
+        "bio": "Look first within drive. Song much another consider marriage read.\nChair attack certain research art adult middle artist. Congress beautiful challenge not site."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
