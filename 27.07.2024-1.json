@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Little",
+    "age": 66,
+    "address": {
+        "street": "David Crossroad",
+        "city": "Port Jacob",
+        "state": "Pennsylvania",
+        "zip": "54002"
+    },
+    "contact": {
+        "phone": "496-439-2228",
+        "servicePhone": "800623559"
+    },
+    "birthday": "1959-22-04",
+    "ip": "209.53.110.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch after star huge mouth morning eight program. Door culture reason.\nSecond item understand safe method authority. Around alone score race say sell sure.",
+        "bio": "Action hear while can knowledge.\nArea expect help security notice. Show there detail blood clearly southern focus. Receive position yard college protect between word. Other than arm thus ok."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
