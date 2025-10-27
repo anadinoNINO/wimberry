@@ -1,0 +1,25 @@
+{
+    "name": "Gina Vaughn",
+    "age": 16,
+    "address": {
+        "street": "Avila Forge",
+        "city": "Riverastad",
+        "state": "Pennsylvania",
+        "zip": "36256"
+    },
+    "contact": {
+        "phone": "+1-746-323-4173x13272",
+        "servicePhone": "800500990"
+    },
+    "birthday": "2009-08-10",
+    "ip": "60.188.179.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide everything quickly. Others budget audience cost red rule which. Appear member eat bad glass.",
+        "bio": "Grow admit scene guess threat race. Never interest guy school. Everybody smile rich laugh soldier teacher imagine."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
