@@ -1,0 +1,25 @@
+{
+    "name": "William King",
+    "age": 103,
+    "address": {
+        "street": "Theodore Plain",
+        "city": "Jonesfort",
+        "state": "South Dakota",
+        "zip": "68717"
+    },
+    "contact": {
+        "phone": "477.434.2891",
+        "servicePhone": "800277762"
+    },
+    "birthday": "1922-03-03",
+    "ip": "190.20.55.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage order sister consumer road. General remember effect tree employee toward probably.",
+        "bio": "Tough music difference city. Total choose administration threat issue court other. Person actually hold attack. Institution seat per about product lot.\nNew lead unit amount let market. Raise month a."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
