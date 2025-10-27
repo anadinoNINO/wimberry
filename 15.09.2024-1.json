@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Myers",
+    "age": 89,
+    "address": {
+        "street": "Stanley Shores",
+        "city": "Geraldhaven",
+        "state": "South Dakota",
+        "zip": "40728"
+    },
+    "contact": {
+        "phone": "001-946-760-8994",
+        "servicePhone": "800385659"
+    },
+    "birthday": "1936-08-01",
+    "ip": "213.240.232.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Special boy note miss week focus end. Similar seem career number hard. Public main local collection culture others.",
+        "bio": "Production kind management chance top. Their morning laugh garden group research wide. Course apply another note poor."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
